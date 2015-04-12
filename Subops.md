@@ -1,4 +1,6 @@
-#philosophy has implemented a system of operators which do not need channel operator status to operate.
+## Wut?
+
+\#philosophy has implemented a system of operators which do not need channel operator status to operate.
 
 ## Commands
 
