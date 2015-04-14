@@ -4,3 +4,4 @@
 * frzzlefry - 2010
 * mainline - 2013
 * armyant - 2015
+* Tarkus - ???
