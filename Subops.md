@@ -6,8 +6,8 @@
 
 These commands only work if the bot `usefully` is opped, and you must be registered and logged in to usefully in order to use them.
 
-* `!register <nick> <password>: Register to use the bot (use /msg, of course)
-* `!login <nick> <password>: Log in/authenticate to the bot (use /msg)
+* `!register <nick> <password>`: Register to use the bot (use /msg, of course)
+* `!login <nick> <password>`: Log in/authenticate to the bot (use /msg)
 * `!logout`: Log out of the bot
 * `!kick <nick> <message>`: Kick a user from the channel (subops only)
 * `!ban <nick> <message>`: Kick and ban a user from the channel (subops only)
