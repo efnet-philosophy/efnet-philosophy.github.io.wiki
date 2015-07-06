@@ -18,6 +18,9 @@ These commands only work if the bot `usefully` is opped, and you must be registe
 1. Be a regular
 2. Be registered to the bot
 3. Don't be stupid
+4. Tell an admin (Bougyman, Death_Syn) what nick you registered as.
+5. A bureaucratic process will begin that may end up with rewarding of subops, banning, or public execution.
+6. Enjoy your chat
 
 ## Operator Control
 
