@@ -4,23 +4,21 @@
 
 ## Commands
 
-These commands only work if the bot `usefully` is opped.
+These commands only work if the bot `usefully` is opped, and you must be registered and logged in to usefully in order to use them.
 
-* `!kick <nick> <message>`: Kick a user from the channel
-* `!ban <nick> <message>`: Kick and ban a user from the channel
+* `!register <nick> <password>: Register to use the bot (use /msg, of course)
+* `!login <nick> <password>: Log in/authenticate to the bot (use /msg)
+* `!logout`: Log out of the bot
+* `!kick <nick> <message>`: Kick a user from the channel (subops only)
+* `!ban <nick> <message>`: Kick and ban a user from the channel (subops only)
 * `!dance <nick> <message>`: Initiate a dance-off with a user
 
 ## How to be a subop:
 
 1. Be a regular
-2. Have a static hostmask or ask for bot credentials
+2. Be registered to the bot
 3. Don't be stupid
 
 ## Operator Control
 
-Anyone with voice is considered a subop. Manually voicing a user is therefore going to be punished by the bots, in voicebitch mode. In cases where the channel is +m and you want to voice users, do the following
-
-1. `.deop usefully #philosophy`
-2. `.chanset #philosophy -voicebitch`
-
-Then you can voice whomever you like. Once the channel is "normalized" again, set +voicebitch and re-op usefully.
+Voice no longer has anything to do with subops. So long as usefully is opped any subop can perform commands which their level allows them. To disable subops, deop usefully.
