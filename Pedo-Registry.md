@@ -1,2 +1,6 @@
-Please list all known pedos here.
+laudanum 
+(aka: assbag)
+
+jaysonsunshine
+(aka: all kinds of shit)
 
