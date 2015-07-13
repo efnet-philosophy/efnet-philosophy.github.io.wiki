@@ -1,7 +1,11 @@
 **Kingdom of Ashes** (Formerly known as the Kingdom of Beri-Beri)
 
 His Majesty, Sorceror Dragonbane and King of the Kingdom of Ashes!
+***
+
 Lord Getty the Skydragon, King's Mage and Keeper of Time of the Kingdom of Ashes
+***
+
 Your Grace 
 Count Willysnicks? of the Kingdom of Ashes 
 The Late Villein Ponderosa of the Kingdom of Ashes
@@ -60,3 +64,4 @@ The Witchking, King of Witchkingdom!
 
 Dragon, Dragon of the Outlands!
 outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, * 
+***
