@@ -1,6 +1,6 @@
 **Kingdom of Ashes** (Formerly known as the Kingdom of Beri-Beri)
 
-His Majesty, Sorceror Dragonbane and King of the Kingdom of Ashes!***
+His Majesty, Sorceror Dragonbane and King of the Kingdom of Ashes!
 
 Lord Getty the Skydragon, King's Mage and Keeper of Time of the Kingdom of Ashes***
 Your Grace 
