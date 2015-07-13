@@ -59,4 +59,4 @@ The Witchking, King of Witchkingdom!
 **Outlands**
 
 Dragon, Dragon of the Outlands!
-outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, 
+outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, * 
