@@ -60,15 +60,3 @@ The Witchking, King of Witchkingdom!
 
 Dragon, Dragon of the Outlands!
 outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, outlander, 
-
-
-
-
-King Olegarchio of the Kingdom of Frambuesas Azules! - olegario
-Monarch Butterly of the Kingdom of No It Isn't!! - pm
-The Witchking, King of Witchkingdom! - Arkuat
-Her Majesty Queen and High Chancellor Yut Ala Bonce of Fergun Isle 
-My Outlandishness of Fergun Isle! - rich
-
-His Majesty invites you to the Kingdom of Ashes. As herald I invite all denizens of this channel to join him in court with a title of their choosing and a family name of their liking
-
