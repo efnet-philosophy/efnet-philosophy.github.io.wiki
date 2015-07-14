@@ -1,4 +1,5 @@
 **Kingdom of Ashes** (Formerly known as the Kingdom of Beri-Beri)
+https://www.nationstates.net/nation=the_kingdom_of_ashes
 
 His Majesty, Sorceror Dragonbane and King of the Kingdom of Ashes!
 
