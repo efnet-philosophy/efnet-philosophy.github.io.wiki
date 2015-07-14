@@ -1,4 +1,5 @@
 * phunistle - 1998
+* KrazyKid - 2013
 * Olorin - ???
 * YYZGirl - 2003
 * frzzlefry - 2010
