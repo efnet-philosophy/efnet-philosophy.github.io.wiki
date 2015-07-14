@@ -31,9 +31,8 @@ Earl de Chateleau of the Kingdom of Ashes
 
 Marquis de Nog of the Kingdom of Ashes
 
-Herald and Advisor to His Majesty, Crier of Entrances and Keeper of the Lists of the Kingdom of Ashes (His 
-
-Majesty invites you to the Kingdom of Ashes. As herald I invite all outlanders to join him in court with a title of their choosing and a family name of their liking)
+Herald and Advisor to His Majesty, Crier of Entrances and Keeper of the Lists of the Kingdom of Ashes 
+(His Majesty invites you to the Kingdom of Ashes. As herald I invite all outlanders to join him in court with a title of their choosing and a family name of their liking)
 
 Dragoon Picard of the Kingdom of Ashes
 
