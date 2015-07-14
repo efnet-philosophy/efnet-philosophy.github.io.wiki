@@ -71,6 +71,8 @@ Lord Finklebottom The Brave, Troubadour of the Kingdom of Ashes
 
 Ser Scumbag of Porch, Slayer of Beers, Immolator of Joints of the Kingdom of Ashes
 
+Duke Traubennuss of the Kingdom of Ashes
+
 **Kingdom of Oceania**
 
 Zoste Patrikia ?eß???a of the Kingdom of Oceania!
