@@ -73,6 +73,8 @@ Ser Scumbag of Porch, Slayer of Beers, Immolator of Joints of the Kingdom of Ash
 
 Duke Traubennuss of the Kingdom of Ashes
 
+Peasant Prostate of the Kingdom of Ashes
+
 **Kingdom of Oceania**
 
 Zoste Patrikia ?eß???a of the Kingdom of Oceania!
