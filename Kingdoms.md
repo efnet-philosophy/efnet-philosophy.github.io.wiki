@@ -71,7 +71,7 @@ Lord Finklebottom The Brave, Troubadour of the Kingdom of Ashes
 
 Ser Scumbag of Porch, Slayer of Beers, Immolator of Joints of the Kingdom of Ashes
 
-Duke Traubennuss of the Kingdom of Ashes
+Duke Traubennuss, The Keymaster of the Kingdom of Ashes
 
 Peasant Prostate of the Kingdom of Ashes
 
