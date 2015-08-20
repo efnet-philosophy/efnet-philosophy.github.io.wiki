@@ -1,0 +1,1 @@
+free, illegitimate, two hour bans for serious/trolling raceclownery, being an actual pedophile and death threats
