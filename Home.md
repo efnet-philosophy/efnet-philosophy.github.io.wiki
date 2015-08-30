@@ -1,3 +1,3 @@
-Hello. Some links.
+## #philosophy on efnet irc channel Wiki
 
-http://dev.bougyman.com/philo-logs/stats.html
+* [Channel Rules](https://github.com/efnet-philosophy/efnet-philosophy.github.io/wiki/Rules-of-the-Channel)
