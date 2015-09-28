@@ -3,5 +3,5 @@ laudanum
 
 jaysonsunshine
 (aka: Chidiegwu, AchtungZ8, Fisker)
-(ip: *!*@rrcs-76-79-191-59.west.biz.rr.com, ~realname@104.200.151.61)
+(ip: *!*@rrcs-76-79-191-59.west.biz.rr.com, ~realname@104.200.151.61, 62ef57f2@c-98-239-87-242.hsd1.ca.comcast.net)
 
