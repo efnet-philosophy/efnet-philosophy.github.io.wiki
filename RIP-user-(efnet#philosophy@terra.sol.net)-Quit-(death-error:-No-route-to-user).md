@@ -6,5 +6,6 @@
 * mainline - 2013
 * armyant - 2015
 * Tarkus - 2007
+* clade - 2007
 * blihoorlt - ???
 * awol - ???
