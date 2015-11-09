@@ -1,7 +1,7 @@
 Who do you think will croak next?
 
 * strewth
-* bougyman (1 vote)
+* bougyman (2 votes)
 * TwoKnives
 * Neff
 * resident-
