@@ -1,0 +1,10 @@
+I, lockie, denizen of efnet #philosophy, banish the chatter known as ados henceforth from the channel until the end of eternity. His chat crime of spoiling Star Wars: The Force Awakens is evidence that he is a traitor to nerds and men alike. This level of malice can not and will not be tolerated by the likes of all good and neutral denizens. He will forever come and go as WDWCASC. As FSM as my witness, so be it.
+
+Extrajudicial Evidence:
+
+9:43 PM ← ados was kicked from #philosophy by usefully (~bruce@usefully.voidlinux.us): Banned by lockie's request
+9:43 PM <ados> thats not even a real spoiler
+9:43 PM <ados> you should unban me
+
+This chatter shall not ever be unbanned, for he applied a link to the channel that had the spoiler to the movie, in the url. Further details cannot be stated openly, but can be requested. What he considered to "not be a real spoiler" indeed was. If the spoiler was made in jest it may have been forgiven, but that and this is not the case. Spoiling a movie intentionally is an unpardonable chat crime.
+
