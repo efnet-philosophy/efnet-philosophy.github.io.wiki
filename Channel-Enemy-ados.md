@@ -6,5 +6,14 @@ Extrajudicial Evidence:
 9:43 PM ados: thats not even a real spoiler
 9:43 PM ados: you should unban me
 
+[00:24] (ados) like, it was my twitter account
+[00:24] (ados) i control it
+[00:24] (ados) i did it days before the film even came out
+
 This chatter shall not ever be unbanned, for he applied a link to the channel that had the spoiler to the movie, in the url. Further details cannot be stated openly, but can be requested. What he considered to "not be a real spoiler" indeed was. If the spoiler was made in jest it may have been forgiven, but that and this is not the case. Spoiling a movie intentionally is an unpardonable chat crime.
+
+List of Hostmasks:
+
+Augusto Pinochet (~Pinochet@192.162.26.26 / 192.162.26.26)
+ados is connected via irc.underworld.no (Underworld EFnet Client Server)
 
