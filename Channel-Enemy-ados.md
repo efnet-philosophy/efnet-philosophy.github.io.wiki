@@ -14,6 +14,10 @@ This chatter shall not ever be unbanned, for he applied a link to the channel th
 
 List of Hostmasks:
 
-Augusto Pinochet (~Pinochet@192.162.26.26 / 192.162.26.26)
+ados - Augusto Pinochet (~Pinochet@192.162.26.26 / 192.162.26.26)
 ados is connected via irc.underworld.no (Underworld EFnet Client Server)
+
+poopy123 - poopy123@c-73-228-230-125.hsd1.mn.comcast.net
+... (poopy123@c-73-228-230-125.hsd1.mn.comcast.net / 73.228.230.125)
+poopy123 is connected via efnet.port80.se (MARK MY WORDS!)
 
