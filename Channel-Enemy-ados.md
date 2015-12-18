@@ -21,3 +21,5 @@ poopy123 - poopy123@c-73-228-230-125.hsd1.mn.comcast.net
 ... (poopy123@c-73-228-230-125.hsd1.mn.comcast.net / 73.228.230.125)
 poopy123 is connected via efnet.port80.se (MARK MY WORDS!)
 
+abacus993 (~abacus993@107-137-204-248.lightspeed.cicril.sbcglobal.net)
+
