@@ -8,7 +8,12 @@ Jan 27th - banned the regular chatter known as dccocks for questioning his story
 
 10:58 AM <•wave> warning you lockie
 10:58 AM <lockie> stand down there, mick jagger 
-10:59 AM •wave banned *!uid101727@2001:67c:2f08:6::1:8d5f (+b)
+10:59 AM •wave banned *!uidxxxxx@2001:67c:2f08:6::1:8d5f (+b)
 10:59 AM ← lockie was kicked by montaigne (rubyist@ex.zimbello.it): (ar) Banned
 
 Feb 8th - banned the regular chatter known as lockie for questioning his story about being a rock legend
+
+[09:24] * wave sets mode: +b *!~w@xxxxxx.ip4.static.sl-reverse.com
+
+Feb 16th - banned the regular chatter known as copman instead of answering a question about whether or not he ever bought drugs in singapore
+
