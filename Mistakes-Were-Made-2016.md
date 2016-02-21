@@ -7,7 +7,7 @@
 Jan 27th - banned the regular chatter known as dccocks for questioning his story about speargunning an oyster poacher
 
 10:58 AM <•wave> warning you lockie
-10:58 AM <lockie> stand down there, mick jagger 
+10:58 AM < lockie> stand down there, mick jagger 
 10:59 AM •wave banned *!uidxxxxx@2001:67c:2f08:6::1:8d5f (+b)
 10:59 AM ← lockie was kicked by montaigne (rubyist@ex.zimbello.it): (ar) Banned
 
