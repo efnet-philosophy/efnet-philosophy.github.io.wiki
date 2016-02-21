@@ -17,8 +17,8 @@ Feb 8th - banned the regular chatter known as lockie for questioning his story a
 
 Feb 16th - banned the regular chatter known as copman instead of answering a question about whether or not he ever bought drugs in singapore
 
- [14:04:20] @wave: yep i just made a salad
-[14:04:52] manbun: ever use ur own semen as dressing?
+ [14:04:20] <@wave> yep i just made a salad
+[14:04:52] <manbun> ever use ur own semen as dressing?
 [14:09:41] *** wave sets mode: +b *!~manbun@xxxx:5300:60:3b6c:3bd:1747:46d7:xxxx
 [14:09:41] *** manbun was kicked by voidlinux (ev!k Banned)
 
