@@ -24,3 +24,10 @@ Feb 16th - banned the regular chatter known as copman instead of answering a que
 
 Feb 21st - banned the regular chatter known as manbun for suggesting a salad dressing flavor
 
+17:31 <+fahrzeug> https://www.youtube.com/watch?v=-RBSrUtX0bA
+17:31 <@usefully> fahrzeug: 'Stubb (A Dub) by Mr Bungle' (311819 views) -  off of their self-titled debut album. (https://goo.gl/A4s7pS)
+17:31 -!- mode/#philosophy [+b *!~grapenuts@c-50-161-70-69.hsd1.ca.comcast.net] by wave
+17:31 -!- fahrzeug was kicked from #philosophy by voidlinux [ev!k Banned]
+
+Feb 25th - banned the regular chatter known as grapenuts for posting a mr. bungle song, instead of moderating the channel during a Communmist Manifesto Flood by another chatter 
+
