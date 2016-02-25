@@ -31,3 +31,8 @@ Feb 21st - banned the regular chatter known as manbun for suggesting a salad dre
 
 Feb 25th - banned the regular chatter known as grapenuts for posting a mr. bungle song, instead of moderating the channel during a Communmist Manifesto Flood by another chatter 
 
+18:00 -!- mode/#philosophy [+b *!golem@shell.xshellz.com] by wave
+18:00 -!- Lucilla was kicked from #philosophy by tyfoon [Banned]
+
+Feb 25th - banned the regular chatter known as Lucilla for pointing out he didn't know how to moderate a channel
+
