@@ -40,7 +40,7 @@ Feb 25th - banned the regular chatter known as Lucilla for pointing out he didn'
 11:02 <@wave> hi doc
 11:03 <@wave> you still a doctor
 11:03 <+typhon> Hello retard. It is time for you to go to bed.
-11:03 -!- mode/#philosophy [+b *!~SENDER@104.131.150.49] by wave
+11:03 -!- mode/#philosophy [+b *!~SENDER@xxx.xx.xxxx.xx] by wave
 11:03 -!- typhon was kicked from #philosophy by tyfoon [Banned]
 
 Feb 27th - banned the regular chatter known as typhon for emotional reasons
