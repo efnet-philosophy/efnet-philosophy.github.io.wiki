@@ -1,3 +1,4 @@
+<pre>
 8:45 PM <•wave> !ban nxptrcae
 8:45 PM ? nxptrcae was kicked by usefully (bougyman@usefully.voidlinux.us): Banned by wave's request
 8:45 PM •usefully banned nxptrcae!*@* (+b)
