@@ -58,3 +58,9 @@ picking fights with anyone and everyone, whenever he can? TwoKnives?
 
 Feb 27th - banned the regular chatter known as typhon for emotional reasons
 
+Shrike was kicked off #philosophy by usefully (Banned by wave's request)
+mode/#philosophy [+b Shrike!*@*] by usefully
+mode/#philosophy [+b *!*@chickenpox.makes.you.sterile.org] by usefully
+
+April 12th - banned the new chatter known as Shrike for doubting his "vietnam service"
+
