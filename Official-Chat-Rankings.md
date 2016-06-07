@@ -20,3 +20,13 @@ Updated whenever the fuck we feel like it.
 18. penut
 19. pm
 20. Viseus
+
+Factors involved in the rankings:
+
+1: Being Howto (automatical #1 ranking)
+1: Activity (but only activity which doesn't suck)
+2: Amount of non-dumb conversations started (positive impact)
+3: Amount of dumb conversations started (negative impact)
+4: The amount of chatters who think you're "Pretty Cool" (positive impact)
+5: The amount of chatters who think you're "Pretty Lame" (negative impact)
+6: Howto's unassailable personality assessment
