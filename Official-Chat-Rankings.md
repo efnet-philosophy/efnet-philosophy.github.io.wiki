@@ -6,9 +6,9 @@ Updated whenever the fuck we feel like it.
 4. olegario
 5. resident-
 6. cjello
-7. fahrrad
+7. grapenuts (fahrrad)
 8. typhon
-9. gravylung
+9. iamasheep
 10. Neff
 11. Exnihilo
 12. liveleigh
